@@ -19,6 +19,11 @@ GitHub Pages로 배포되며, 별도 빌드 없이 `index.html` 단일 파일로
 - 결과 텍스트 복사 버튼 (카톡 전달용)
 - 카카오 채널 상담 / 증권 점검 신청서 링크
 
+## 배포
+- 주소: https://utd9144-beep.github.io/ (HTTPS 200, HTTP 301 → HTTPS)
+- 저장소: https://github.com/utd9144-beep/utd9144-beep.github.io (public, main 브랜치 / 루트)
+- 수정 방법: `index.html` 수정 → `git add -A && git commit -m "..." && git push origin main` → 1~2분 뒤 반영
+
 ## 원칙
 - 특정 보험회사·상품명을 표기하지 않고, 제도·약관 구조만 근거로 사용합니다.
 - 점수는 참고용 지표이며, 실제 보장은 가입 증권과 약관이 기준입니다.
